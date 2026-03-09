@@ -41,6 +41,7 @@ Presenta la información general del proyecto, incluyendo:
 - datos del autor
 - descripción del dataset
 - tecnologías utilizadas
+  <img width="1784" height="787" alt="image" src="https://github.com/user-attachments/assets/dced6a63-5889-4128-a0e7-92489975661e" />
 
 ---
 
@@ -55,12 +56,15 @@ Funcionalidades:
 - validación de carga del archivo
 - vista previa del dataset
 - visualización de dimensiones (filas y columnas)
+  <img width="955" height="505" alt="image" src="https://github.com/user-attachments/assets/3fe20fd0-f5fb-405f-b063-77483510bf3f" />
+
 
 ---
 
 ## Análisis Exploratorio de Datos (EDA)
 
 El núcleo del proyecto consiste en una serie de análisis exploratorios organizados en diferentes secciones.
+<img width="1392" height="705" alt="image" src="https://github.com/user-attachments/assets/4daf2501-f340-4995-826a-d11766678279" />
 
 ---
 
