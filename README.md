@@ -1,7 +1,6 @@
 # Telco Customer Churn – Análisis Exploratorio de Datos (EDA)
 
 Aplicación web desarrollada en Streamlit que permite realizar un Análisis Exploratorio de Datos (EDA) sobre el dataset TelcoCustomerChurn, con el objetivo de identificar patrones asociados a la fuga de clientes (Churn).
-
 Este proyecto forma parte del Caso de Estudio N°2 de la Especialización en Python for Analytics y busca aplicar de manera integrada conceptos de análisis de datos, programación en Python y visualización interactiva mediante una aplicación analítica.
 
 ---
